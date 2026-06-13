@@ -1,0 +1,2149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lic. Cintia Martínez — Psicóloga | Psicoanálisis y Sexología Clínica en Rosario y Carcarañá</title>
+    <meta name="description"
+        content="Psicóloga psicoanalítica Lic. Cintia Martínez. Atención de adolescentes, jóvenes y adultos. Sexología clínica. Consultorio en Rosario, Carcarañá y terapia online.">
+    <meta name="keywords"
+        content="psicóloga, psicoanálisis, sexología clínica, Rosario, Carcarañá, terapia online, Cintia Martínez">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <style>
+        /* ═══════════════════════════════════════════════════
+           DESIGN SYSTEM — Organic / Natural + Luxury Refined
+           ═══════════════════════════════════════════════════ */
+        :root {
+            --cream: #F7F3EC;
+            --cream-deep: #EDE7DA;
+            --green: #4A7C59;
+            --green-dark: #3A6347;
+            --green-light: #5E9A70;
+            --green-pale: rgba(74, 124, 89, 0.07);
+            --ochre: #C8963E;
+            --ochre-light: #D4A85A;
+            --terracotta: #C0622F;
+            --terracotta-light: #D47A4A;
+            --brown: #7B5230;
+            --brown-light: #9A6B42;
+            --text: #2C2C2C;
+            --text-muted: #5A5550;
+            --text-light: #8A8480;
+            --white: #FFFFFF;
+            --whatsapp: #25D366;
+            --whatsapp-hover: #1EBE5A;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'DM Sans', -apple-system, sans-serif;
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2.5rem;
+            --space-xl: 4rem;
+            --space-2xl: 6rem;
+            --space-3xl: 8rem;
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --radius-xl: 28px;
+            --radius-pill: 50px;
+            --shadow-soft: 0 4px 20px rgba(123, 82, 48, 0.07);
+            --shadow-card: 0 8px 32px rgba(123, 82, 48, 0.09);
+            --shadow-elevated: 0 20px 60px rgba(123, 82, 48, 0.13);
+            --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+            --transition-base: 0.35s var(--ease-out);
+            --transition-slow: 0.6s var(--ease-out);
+        }
+
+        /* ═══════════════════════════
+           RESET & BASE
+           ═══════════════════════════ */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text);
+            background-color: var(--cream);
+            line-height: 1.75;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ═══════════════════════════
+           TYPOGRAPHY
+           ═══════════════════════════ */
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: var(--font-display);
+            font-weight: 600;
+            line-height: 1.15;
+        }
+
+        h1 {
+            font-size: clamp(2.8rem, 6vw, 4.8rem);
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+        }
+
+        p {
+            font-size: clamp(1rem, 1.6vw, 1.1rem);
+        }
+
+        /* ═══════════════════════════
+           LAYOUT
+           ═══════════════════════════ */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+
+        .section {
+            padding: var(--space-3xl) 0;
+        }
+
+        /* ═══════════════════════════
+           SCROLL REVEAL
+           ═══════════════════════════ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(36px);
+            transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 {
+            transition-delay: 0.1s;
+        }
+
+        .reveal-delay-2 {
+            transition-delay: 0.2s;
+        }
+
+        .reveal-delay-3 {
+            transition-delay: 0.3s;
+        }
+
+        .reveal-delay-4 {
+            transition-delay: 0.4s;
+        }
+
+        /* ═══════════════════════════
+           INLINE SVG ICON SYSTEM
+           ═══════════════════════════ */
+        .icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 1em;
+            height: 1em;
+            flex-shrink: 0;
+        }
+
+        .icon svg {
+            width: 100%;
+            height: 100%;
+            fill: currentColor;
+        }
+
+        /* ═══════════════════════════
+           NAVIGATION
+           ═══════════════════════════ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: var(--space-sm) 0;
+            transition: background var(--transition-base), box-shadow var(--transition-base), padding var(--transition-base);
+        }
+
+        .navbar.scrolled {
+            background: rgba(247, 243, 236, 0.92);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            box-shadow: 0 1px 16px rgba(123, 82, 48, 0.06);
+            padding: 0.55rem 0;
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-brand {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--green);
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+
+        .nav-brand .psi-symbol {
+            font-size: 1.6rem;
+            color: var(--ochre);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: var(--space-lg);
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            transition: color var(--transition-base);
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--ochre);
+            transition: width var(--transition-base);
+        }
+
+        .nav-links a:hover {
+            color: var(--green-dark);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hamburger */
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 8px;
+            z-index: 110;
+            background: none;
+            border: none;
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 26px;
+            height: 2px;
+            background: var(--text);
+            transition: transform var(--transition-base), opacity var(--transition-base);
+            border-radius: 2px;
+        }
+
+        .nav-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .nav-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* Mobile overlay */
+        .nav-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 90;
+            opacity: 0;
+            transition: opacity var(--transition-base);
+        }
+
+        .nav-overlay.active {
+            display: block;
+            opacity: 1;
+        }
+
+        /* ═══════════════════════════
+           SECTION DIVIDER
+           ═══════════════════════════ */
+        .section-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-md);
+            padding: var(--space-lg) 0;
+        }
+
+        .section-divider::before,
+        .section-divider::after {
+            content: '';
+            flex: 1;
+            max-width: 120px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--ochre-light), transparent);
+        }
+
+        .section-divider .psi-ornament {
+            font-size: 1.8rem;
+            color: var(--ochre);
+            font-family: var(--font-display);
+            font-weight: 400;
+            opacity: 0.55;
+        }
+
+        /* ═══════════════════════════
+           HERO
+           ═══════════════════════════ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 20% 80%, rgba(74, 124, 89, 0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(200, 150, 62, 0.06) 0%, transparent 50%),
+                linear-gradient(180deg, var(--cream) 0%, var(--cream-deep) 100%);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(74, 124, 89, 0.04) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float-organic 20s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -15%;
+            left: -5%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(200, 150, 62, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float-organic 25s ease-in-out infinite reverse;
+        }
+
+        @keyframes float-organic {
+
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            33% {
+                transform: translate(30px, -20px) scale(1.05);
+            }
+
+            66% {
+                transform: translate(-20px, 15px) scale(0.95);
+            }
+        }
+
+        .hero-content {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            padding: var(--space-3xl) var(--space-md);
+        }
+
+        .hero-logo {
+            width: 190px;
+            height: 190px;
+            margin: 0 auto var(--space-lg);
+            animation: hero-entrance 1.2s var(--ease-out) both;
+            filter: drop-shadow(0 8px 24px rgba(123, 82, 48, 0.12));
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        @keyframes hero-entrance {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .hero h1 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-sm);
+            animation: hero-entrance 1.2s var(--ease-out) 0.2s both;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-display);
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            color: var(--text-muted);
+            font-weight: 400;
+            font-style: italic;
+            letter-spacing: 0.04em;
+            margin-bottom: var(--space-xs);
+            animation: hero-entrance 1.2s var(--ease-out) 0.35s both;
+        }
+
+        .hero-credentials {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: var(--space-xl);
+            animation: hero-entrance 1.2s var(--ease-out) 0.45s both;
+        }
+
+        .hero-cta {
+            animation: hero-entrance 1.2s var(--ease-out) 0.55s both;
+        }
+
+        /* Scroll hint arrow */
+        .hero-scroll-hint {
+            position: absolute;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: hero-entrance 1.2s var(--ease-out) 0.8s both;
+            z-index: 2;
+        }
+
+        .hero-scroll-hint .scroll-arrow {
+            width: 28px;
+            height: 28px;
+            color: var(--ochre);
+            opacity: 0.5;
+            animation: bounce-arrow 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce-arrow {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(8px);
+            }
+        }
+
+        /* ═══════════════════════════
+           BUTTONS
+           ═══════════════════════════ */
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            background: var(--whatsapp);
+            color: var(--white);
+            font-family: var(--font-body);
+            font-size: 1.05rem;
+            font-weight: 600;
+            padding: 1rem 2.4rem;
+            border-radius: var(--radius-pill);
+            border: none;
+            cursor: pointer;
+            transition: transform var(--transition-base), box-shadow var(--transition-base), background var(--transition-base);
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.3);
+            text-decoration: none;
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 36px rgba(37, 211, 102, 0.4);
+            background: var(--whatsapp-hover);
+        }
+
+        .btn-whatsapp:active {
+            transform: translateY(-1px);
+        }
+
+        .btn-whatsapp svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        .btn-whatsapp-lg {
+            font-size: 1.15rem;
+            padding: 1.15rem 2.8rem;
+        }
+
+        /* ═══════════════════════════
+           ABOUT SECTION
+           ═══════════════════════════ */
+        .about {
+            background: var(--white);
+        }
+
+        .about-inner {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: var(--space-3xl);
+            align-items: center;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-image-frame {
+            position: relative;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            aspect-ratio: 3 / 4;
+            background: linear-gradient(145deg, var(--green) 0%, var(--green-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-image-frame::before {
+            content: 'ψ';
+            font-family: var(--font-display);
+            font-size: 10rem;
+            color: rgba(255, 255, 255, 0.06);
+            position: absolute;
+        }
+
+        .about-image-accent {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--ochre) 0%, var(--ochre-light) 100%);
+            opacity: 0.12;
+            z-index: -1;
+        }
+
+        .about-psi-central {
+            font-family: var(--font-display);
+            font-size: 6rem;
+            color: rgba(255, 255, 255, 0.2);
+            line-height: 1;
+        }
+
+        .about-text h2 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-md);
+        }
+
+        .about-text h2 span {
+            color: var(--ochre);
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            margin-bottom: var(--space-md);
+        }
+
+        .about-credentials-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+            margin-top: var(--space-lg);
+        }
+
+        .about-credentials-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-sm);
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .about-credentials-list li .icon {
+            font-size: 1rem;
+            color: var(--ochre);
+            margin-top: 3px;
+        }
+
+        /* ═══════════════════════════
+           PROCESS / HOW IT WORKS
+           ═══════════════════════════ */
+        .process {
+            background: var(--cream);
+        }
+
+        .process-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .process-header h2 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-sm);
+        }
+
+        .process-header p {
+            color: var(--text-muted);
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--space-md);
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        /* Connecting line behind steps */
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 12.5%;
+            right: 12.5%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--ochre-light), var(--green-light), var(--ochre-light));
+            opacity: 0.25;
+            z-index: 0;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            padding: var(--space-sm);
+        }
+
+        .process-step-number {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: var(--white);
+            border: 2px solid var(--ochre-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--space-md);
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--ochre);
+            transition: all var(--transition-base);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .process-step:hover .process-step-number {
+            background: var(--ochre);
+            color: var(--white);
+            border-color: var(--ochre);
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(200, 150, 62, 0.3);
+        }
+
+        .process-step h3 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-xs);
+            font-size: 1.15rem;
+        }
+
+        .process-step p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════
+           TOPICS SECTION
+           ═══════════════════════════ */
+        .topics {
+            background: var(--white);
+        }
+
+        .topics-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .topics-header h2 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-sm);
+        }
+
+        .topics-header p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+            gap: var(--space-sm);
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .topic-chip {
+            background: var(--cream);
+            border: 1px solid rgba(123, 82, 48, 0.06);
+            border-radius: var(--radius-md);
+            padding: var(--space-md) var(--space-sm);
+            text-align: center;
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--text);
+            transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+            cursor: default;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .topic-chip::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--green), var(--ochre));
+            transform: scaleX(0);
+            transition: transform var(--transition-base);
+            transform-origin: left;
+        }
+
+        .topic-chip:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-card);
+            border-color: rgba(200, 150, 62, 0.15);
+        }
+
+        .topic-chip:hover::before {
+            transform: scaleX(1);
+        }
+
+        .topic-chip .chip-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            margin: 0 auto var(--space-xs);
+            border-radius: 50%;
+            background: var(--green-pale);
+            color: var(--green);
+            font-size: 1.1rem;
+            transition: background var(--transition-base), color var(--transition-base);
+        }
+
+        .topic-chip:hover .chip-icon {
+            background: var(--green);
+            color: var(--white);
+        }
+
+        /* ═══════════════════════════
+           MODALITIES SECTION
+           ═══════════════════════════ */
+        .modalities {
+            background: var(--cream);
+        }
+
+        .modalities-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .modalities-header h2 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-sm);
+        }
+
+        .modalities-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-lg);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .modality-card {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            padding: var(--space-xl) var(--space-lg);
+            text-align: center;
+            transition: transform var(--transition-base), box-shadow var(--transition-base);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(123, 82, 48, 0.04);
+        }
+
+        .modality-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--green), var(--ochre));
+            transform: scaleX(0);
+            transition: transform var(--transition-slow);
+            transform-origin: center;
+        }
+
+        .modality-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .modality-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .modality-icon {
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--space-md);
+            font-size: 1.5rem;
+        }
+
+        .modality-card:nth-child(1) .modality-icon {
+            background: linear-gradient(135deg, rgba(74, 124, 89, 0.12), rgba(74, 124, 89, 0.03));
+            color: var(--green);
+        }
+
+        .modality-card:nth-child(2) .modality-icon {
+            background: linear-gradient(135deg, rgba(200, 150, 62, 0.12), rgba(200, 150, 62, 0.03));
+            color: var(--ochre);
+        }
+
+        .modality-card:nth-child(3) .modality-icon {
+            background: linear-gradient(135deg, rgba(192, 98, 47, 0.12), rgba(192, 98, 47, 0.03));
+            color: var(--terracotta);
+        }
+
+        .modality-card h3 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-xs);
+        }
+
+        .modality-card p {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+        }
+
+        .modality-address {
+            margin-top: var(--space-sm);
+            font-size: 0.84rem !important;
+            color: var(--text-light) !important;
+            font-style: italic;
+        }
+
+        /* ═══════════════════════════
+           MAP SECTION
+           ═══════════════════════════ */
+        .map-section {
+            background: var(--white);
+        }
+
+        .map-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .map-header h2 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-sm);
+        }
+
+        .map-header p {
+            color: var(--text-muted);
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .maps-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-lg);
+        }
+
+        .map-card {
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            border: 1px solid rgba(123, 82, 48, 0.06);
+            box-shadow: var(--shadow-soft);
+            transition: box-shadow var(--transition-base), transform var(--transition-base);
+        }
+
+        .map-card:hover {
+            box-shadow: var(--shadow-elevated);
+            transform: translateY(-4px);
+        }
+
+        .map-card-header {
+            padding: var(--space-md) var(--space-md);
+            background: var(--cream);
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+
+        .map-card-header .map-pin {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .map-card:nth-child(1) .map-pin {
+            background: rgba(74, 124, 89, 0.1);
+            color: var(--green);
+        }
+
+        .map-card:nth-child(2) .map-pin {
+            background: rgba(200, 150, 62, 0.1);
+            color: var(--ochre);
+        }
+
+        .map-card-header h3 {
+            font-size: 1.1rem;
+            color: var(--green-dark);
+        }
+
+        .map-card-header p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        .map-card iframe {
+            width: 100%;
+            height: 280px;
+            border: none;
+            display: block;
+            filter: saturate(0.85) contrast(1.05);
+            transition: filter var(--transition-base);
+        }
+
+        .map-card:hover iframe {
+            filter: saturate(1) contrast(1);
+        }
+
+        /* ═══════════════════════════
+           FAQ SECTION
+           ═══════════════════════════ */
+        .faq {
+            background: var(--cream);
+        }
+
+        .faq-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .faq-header h2 {
+            color: var(--green-dark);
+            margin-bottom: var(--space-sm);
+        }
+
+        .faq-list {
+            max-width: 780px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(123, 82, 48, 0.06);
+            overflow: hidden;
+            transition: box-shadow var(--transition-base), border-color var(--transition-base);
+        }
+
+        .faq-item:hover {
+            border-color: rgba(200, 150, 62, 0.15);
+        }
+
+        .faq-item.active {
+            box-shadow: var(--shadow-card);
+            border-color: rgba(200, 150, 62, 0.2);
+        }
+
+        .faq-question {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: var(--space-md) var(--space-md);
+            cursor: pointer;
+            gap: var(--space-sm);
+            user-select: none;
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--green-dark);
+            transition: color var(--transition-base);
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+        }
+
+        .faq-question:hover {
+            color: var(--ochre);
+        }
+
+        .faq-chevron {
+            width: 20px;
+            height: 20px;
+            color: var(--ochre);
+            flex-shrink: 0;
+            transition: transform var(--transition-base);
+        }
+
+        .faq-item.active .faq-chevron {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s var(--ease-out), padding 0.5s var(--ease-out);
+            padding: 0 var(--space-md);
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 var(--space-md) var(--space-md);
+        }
+
+        .faq-answer p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ═══════════════════════════
+           CTA FINAL
+           ═══════════════════════════ */
+        .cta-final {
+            background: linear-gradient(145deg, var(--green-dark) 0%, var(--green) 50%, var(--green-light) 100%);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-final::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(ellipse at 30% 50%, rgba(200, 150, 62, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 50%, rgba(255, 255, 255, 0.04) 0%, transparent 50%);
+        }
+
+        .cta-final-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-final h2 {
+            color: var(--white);
+            margin-bottom: var(--space-sm);
+            font-size: clamp(2rem, 4.5vw, 3.2rem);
+        }
+
+        .cta-final .cta-subtitle {
+            font-family: var(--font-display);
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            font-style: italic;
+            opacity: 0.85;
+            margin-bottom: var(--space-xl);
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-final .btn-whatsapp {
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-final .btn-whatsapp:hover {
+            box-shadow: 0 12px 44px rgba(0, 0, 0, 0.3);
+        }
+
+        .cta-psi-bg {
+            position: absolute;
+            font-family: var(--font-display);
+            font-size: 18rem;
+            color: rgba(255, 255, 255, 0.03);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            user-select: none;
+        }
+
+        /* ═══════════════════════════
+           FOOTER
+           ═══════════════════════════ */
+        .footer {
+            background: #2A2420;
+            color: rgba(255, 255, 255, 0.7);
+            padding: var(--space-xl) 0 var(--space-lg);
+        }
+
+        .footer-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: var(--space-lg);
+            align-items: start;
+        }
+
+        .footer-brand {
+            font-family: var(--font-display);
+        }
+
+        .footer-brand h4 {
+            font-size: 1.3rem;
+            color: var(--white);
+            margin-bottom: var(--space-xs);
+        }
+
+        .footer-brand p {
+            font-size: 0.85rem;
+            opacity: 0.6;
+        }
+
+        .footer-contact h4 {
+            font-family: var(--font-display);
+            color: var(--white);
+            font-size: 1.1rem;
+            margin-bottom: var(--space-sm);
+        }
+
+        .footer-contact-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+        }
+
+        .footer-contact-list li {
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+
+        .footer-contact-list .icon {
+            font-size: 0.95rem;
+            opacity: 0.6;
+        }
+
+        .footer-contact-list a {
+            transition: color var(--transition-base);
+        }
+
+        .footer-contact-list a:hover {
+            color: var(--ochre-light);
+        }
+
+        .footer-legal {
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .footer-legal p {
+            font-size: 0.8rem;
+            opacity: 0.5;
+            font-style: italic;
+        }
+
+        .footer-bottom {
+            margin-top: var(--space-lg);
+            padding-top: var(--space-md);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+            font-size: 0.8rem;
+            opacity: 0.4;
+        }
+
+        /* ═══════════════════════════
+           FLOATING WHATSAPP
+           ═══════════════════════════ */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 60px;
+            height: 60px;
+            background: var(--whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            transition: transform var(--transition-base), box-shadow var(--transition-base);
+            cursor: pointer;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 32px rgba(37, 211, 102, 0.5);
+        }
+
+        .whatsapp-float svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--white);
+        }
+
+        .whatsapp-float::after {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 2px solid var(--whatsapp);
+            opacity: 0;
+            animation: wa-pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes wa-pulse {
+
+            0%,
+            100% {
+                opacity: 0;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.35;
+                transform: scale(1.15);
+            }
+        }
+
+        /* ═══════════════════════════
+           GRAIN OVERLAY
+           ═══════════════════════════ */
+        .grain-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.02;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+            background-size: 256px 256px;
+        }
+
+        /* ═══════════════════════════
+           RESPONSIVE — TABLET
+           ═══════════════════════════ */
+        @media (max-width: 968px) {
+            .about-inner {
+                grid-template-columns: 1fr;
+                gap: var(--space-xl);
+            }
+
+            .about-image-wrapper {
+                max-width: 340px;
+                margin: 0 auto;
+            }
+
+            .modalities-grid {
+                grid-template-columns: 1fr;
+                max-width: 440px;
+                margin: 0 auto;
+            }
+
+            .maps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-steps::before {
+                display: none;
+            }
+
+            .footer-inner {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: var(--space-lg);
+            }
+
+            .footer-legal {
+                text-align: center;
+            }
+
+            .footer-contact-list {
+                align-items: center;
+            }
+        }
+
+        /* ═══════════════════════════
+           RESPONSIVE — MOBILE
+           ═══════════════════════════ */
+        @media (max-width: 680px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 75%;
+                max-width: 320px;
+                height: 100vh;
+                background: var(--cream);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: var(--space-lg);
+                transition: right var(--transition-slow);
+                box-shadow: -10px 0 40px rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-links.open {
+                right: 0;
+            }
+
+            .nav-links a {
+                font-size: 1.2rem;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .hero-logo {
+                width: 140px;
+                height: 140px;
+            }
+
+            .section {
+                padding: var(--space-2xl) 0;
+            }
+
+            .topics-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: var(--space-xs);
+            }
+
+            .topic-chip {
+                padding: var(--space-sm) var(--space-xs);
+                font-size: 0.82rem;
+            }
+
+            .topic-chip .chip-icon {
+                width: 34px;
+                height: 34px;
+                font-size: 0.95rem;
+            }
+
+            .btn-whatsapp {
+                font-size: 0.95rem;
+                padding: 0.85rem 1.8rem;
+            }
+
+            .btn-whatsapp-lg {
+                font-size: 1rem;
+                padding: 0.95rem 2rem;
+            }
+
+            .whatsapp-float {
+                bottom: 16px;
+                right: 16px;
+                width: 54px;
+                height: 54px;
+            }
+
+            .whatsapp-float svg {
+                width: 28px;
+                height: 28px;
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .map-card iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .topics-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>ψ</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>ψ</text></svg>">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lic. Cintia Martínez — Psicóloga | Rosario y Carcarañá">
+    <meta property="og:description" content="Psicóloga psicoanalítica. Atención a adolescentes, jóvenes y adultos. Sexología clínica. Consultorio en Rosario, Carcarañá y online.">
+    <meta property="og:image" content="https://tudominio.com/assets/logo.png">
+    <meta property="og:url" content="https://tudominio.com/">
+    <meta property="og:locale" content="es_AR">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body>
+
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- ═══════════ NAVIGATION ═══════════ -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Menú principal">
+        <div class="container">
+            <a href="#hero" class="nav-brand">
+                <span class="psi-symbol">ψ</span>
+                Cintia Martínez
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#tematicas">Temáticas</a></li>
+                <li><a href="#modalidades">Modalidades</a></li>
+                <li><a href="#consultorios">Consultorios</a></li>
+                <li><a href="#faq">Preguntas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero section" id="hero">
+        <div class="hero-content">
+            <img src="assets/logo.png" alt="Logo Lic. Cintia Martínez — Árbol con símbolo Psi y pájaros" class="hero-logo"
+                width="190" height="190">
+            <h1>Un espacio para vos</h1>
+            <p class="hero-subtitle">Psicoanálisis · Sexología Clínica · Atención Online</p>
+            <p class="hero-credentials">Lic. Cintia Martínez — Mat. 6830</p>
+            <div class="hero-cta">
+                <a href="https://wa.me/5493416881600" class="btn-whatsapp btn-whatsapp-lg" id="hero-whatsapp-btn"
+                    target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    Escribime por WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint" aria-hidden="true">
+            <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ═══════════ SOBRE MÍ ═══════════ -->
+    <section class="about section" id="sobre-mi">
+        <div class="container">
+            <div class="section-divider reveal"><span class="psi-ornament">ψ</span></div>
+            <div class="about-inner">
+                <div class="about-image-wrapper reveal">
+                    <div class="about-image-frame">
+                        <span class="about-psi-central">ψ</span>
+                    </div>
+                    <div class="about-image-accent" aria-hidden="true"></div>
+                </div>
+                <div class="about-text">
+                    <h2 class="reveal">Sobre <span>mí</span></h2>
+                    <p class="reveal reveal-delay-1">
+                        Soy Cintia Martínez, Licenciada en Psicología con orientación psicoanalítica.
+                        A lo largo de mi trayectoria clínica me he dedicado a acompañar a adolescentes,
+                        jóvenes y adultos en sus procesos de transformación personal, brindando un espacio
+                        de escucha genuina, confianza y contención.
+                    </p>
+                    <p class="reveal reveal-delay-2">
+                        Mi trabajo se basa en el compromiso, la ética profesional y la confidencialidad
+                        absoluta. Creo profundamente en que cada persona tiene la capacidad de encontrar
+                        nuevas formas de habitar su vida, y me apasiona ser parte de ese camino.
+                    </p>
+                    <ul class="about-credentials-list reveal reveal-delay-3">
+                        <li>
+                            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                </svg></span>
+                            Licenciada en Psicología — Orientación Psicoanalítica
+                        </li>
+                        <li>
+                            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                                </svg></span>
+                            Profesora de Nivel Secundario
+                        </li>
+                        <li>
+                            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                                </svg></span>
+                            Especialista en Sexología Clínica
+                        </li>
+                        <li>
+                            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                    <polyline points="14 2 14 8 20 8" />
+                                    <line x1="16" y1="13" x2="8" y2="13" />
+                                    <line x1="16" y1="17" x2="8" y2="17" />
+                                </svg></span>
+                            Matrícula Profesional N° 6830
+                        </li>
+                        <li>
+                            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg></span>
+                            Atención a adolescentes, jóvenes y adultos
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ CÓMO FUNCIONA ═══════════ -->
+    <section class="process section" id="proceso">
+        <div class="container">
+            <div class="section-divider reveal"><span class="psi-ornament">ψ</span></div>
+            <div class="process-header">
+                <h2 class="reveal">¿Cómo funciona?</h2>
+                <p class="reveal reveal-delay-1">Iniciar un proceso terapéutico es más sencillo de lo que pensás.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal">
+                    <div class="process-step-number">1</div>
+                    <h3>Contacto inicial</h3>
+                    <p>Escribime por WhatsApp para coordinar una primera entrevista.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-1">
+                    <div class="process-step-number">2</div>
+                    <h3>Primera entrevista</h3>
+                    <p>Nos conocemos, hablamos de lo que te trae y definimos juntos el encuadre.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-2">
+                    <div class="process-step-number">3</div>
+                    <h3>Sesiones regulares</h3>
+                    <p>Comenzamos un proceso a tu ritmo, con sesiones semanales presenciales u online.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-3">
+                    <div class="process-step-number">4</div>
+                    <h3>Tu transformación</h3>
+                    <p>Avanzamos juntos hacia el bienestar, con acompañamiento constante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ TEMÁTICAS ═══════════ -->
+    <section class="topics section" id="tematicas">
+        <div class="container">
+            <div class="section-divider reveal"><span class="psi-ornament">ψ</span></div>
+            <div class="topics-header">
+                <h2 class="reveal">Temáticas que trato</h2>
+                <p class="reveal reveal-delay-1">Cada persona es única. Estas son algunas de las áreas en las que puedo
+                    acompañarte.</p>
+            </div>
+            <div class="topics-grid">
+                <!-- Each chip: SVG icon in a circle + label -->
+                <div class="topic-chip reveal">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                            <line x1="9" y1="9" x2="9.01" y2="9" />
+                            <line x1="15" y1="9" x2="15.01" y2="9" />
+                        </svg></span>
+                    Angustia
+                </div>
+                <div class="topic-chip reveal reveal-delay-1">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 6v6l4 2" />
+                        </svg></span>
+                    Ansiedad
+                </div>
+                <div class="topic-chip reveal reveal-delay-2">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                        </svg></span>
+                    Ataques de Pánico
+                </div>
+                <div class="topic-chip reveal">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                        </svg></span>
+                    Adicciones
+                </div>
+                <div class="topic-chip reveal reveal-delay-1">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z" />
+                            <line x1="6" y1="2" x2="6" y2="4" />
+                            <line x1="10" y1="2" x2="10" y2="4" />
+                            <line x1="14" y1="2" x2="14" y2="4" />
+                        </svg></span>
+                    Alcoholismo
+                </div>
+                <div class="topic-chip reveal reveal-delay-2">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                        </svg></span>
+                    Depresión
+                </div>
+                <div class="topic-chip reveal">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z" />
+                            <line x1="16" y1="8" x2="2" y2="22" />
+                            <line x1="17.5" y1="15" x2="9" y2="15" />
+                        </svg></span>
+                    Duelo
+                </div>
+                <div class="topic-chip reveal reveal-delay-1">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg></span>
+                    Dependencia Emocional
+                </div>
+                <div class="topic-chip reveal reveal-delay-2">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M16 16s-1.5-2-4-2-4 2-4 2" />
+                            <line x1="9" y1="9" x2="9.01" y2="9" />
+                            <line x1="15" y1="9" x2="15.01" y2="9" />
+                        </svg></span>
+                    Disfunciones Sexuales
+                </div>
+                <div class="topic-chip reveal">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2" />
+                        </svg></span>
+                    Estrés Postraumático
+                </div>
+                <div class="topic-chip reveal reveal-delay-1">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg></span>
+                    Fobias
+                </div>
+                <div class="topic-chip reveal reveal-delay-2">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg></span>
+                    Insomnio
+                </div>
+                <div class="topic-chip reveal">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                        </svg></span>
+                    Obesidad
+                </div>
+                <div class="topic-chip reveal reveal-delay-1">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="23 4 23 10 17 10" />
+                            <polyline points="1 20 1 14 7 14" />
+                            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+                        </svg></span>
+                    TOC
+                </div>
+                <div class="topic-chip reveal reveal-delay-2">
+                    <span class="chip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                        </svg></span>
+                    TDAH
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ MODALIDADES ═══════════ -->
+    <section class="modalities section" id="modalidades">
+        <div class="container">
+            <div class="section-divider reveal"><span class="psi-ornament">ψ</span></div>
+            <div class="modalities-header">
+                <h2 class="reveal">Modalidades de atención</h2>
+            </div>
+            <div class="modalities-grid">
+                <div class="modality-card reveal">
+                    <div class="modality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            <polyline points="9 22 9 12 15 12 15 22" />
+                        </svg>
+                    </div>
+                    <h3>Presencial en Carcarañá</h3>
+                    <p>Atención personalizada en un espacio cálido y privado.</p>
+                    <p class="modality-address">9 de Julio 519, Carcarañá</p>
+                </div>
+                <div class="modality-card reveal reveal-delay-1">
+                    <div class="modality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="2" width="16" height="20" rx="2" ry="2" />
+                            <path d="M9 22v-4h6v4" />
+                            <line x1="8" y1="6" x2="8" y2="6.01" />
+                            <line x1="12" y1="6" x2="12" y2="6.01" />
+                            <line x1="16" y1="6" x2="16" y2="6.01" />
+                            <line x1="8" y1="10" x2="8" y2="10.01" />
+                            <line x1="12" y1="10" x2="12" y2="10.01" />
+                            <line x1="16" y1="10" x2="16" y2="10.01" />
+                            <line x1="8" y1="14" x2="8" y2="14.01" />
+                            <line x1="12" y1="14" x2="12" y2="14.01" />
+                            <line x1="16" y1="14" x2="16" y2="14.01" />
+                        </svg>
+                    </div>
+                    <h3>Presencial en Rosario</h3>
+                    <p>Consultorio céntrico, fácil acceso y ambiente profesional.</p>
+                    <p class="modality-address">San Luis 2287, Rosario</p>
+                </div>
+                <div class="modality-card reveal reveal-delay-2">
+                    <div class="modality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3>Terapia On-Line</h3>
+                    <p>Sesiones por videollamada con la misma calidad y privacidad.</p>
+                    <p class="modality-address">Desde cualquier lugar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ MAPA DE CONSULTORIOS ═══════════ -->
+    <section class="map-section section" id="consultorios">
+        <div class="container">
+            <div class="section-divider reveal"><span class="psi-ornament">ψ</span></div>
+            <div class="map-header">
+                <h2 class="reveal">Mis consultorios</h2>
+                <p class="reveal reveal-delay-1">Encontrá el consultorio más cercano o elegí la modalidad online.</p>
+            </div>
+            <div class="maps-grid">
+                <div class="map-card reveal">
+                    <div class="map-card-header">
+                        <div class="map-pin">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Carcarañá</h3>
+                            <p>9 de Julio 519</p>
+                        </div>
+                    </div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.5!2d-61.158!3d-32.856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b5c7a0a0a0a0a1%3A0x1!2s9+de+Julio+519%2C+Carcara%C3%B1%C3%A1%2C+Santa+Fe!5e0!3m2!1ses!2sar!4v1700000000000"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa del consultorio en Carcarañá"></iframe>
+                </div>
+                <div class="map-card reveal reveal-delay-1">
+                    <div class="map-card-header">
+                        <div class="map-pin">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Rosario</h3>
+                            <p>San Luis 2287</p>
+                        </div>
+                    </div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3348.5!2d-60.651!3d-32.947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b7ab1a5a5a5a5b%3A0x2!2sSan+Luis+2287%2C+Rosario%2C+Santa+Fe!5e0!3m2!1ses!2sar!4v1700000000001"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa del consultorio en Rosario"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ FAQ ═══════════ -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section-divider reveal"><span class="psi-ornament">ψ</span></div>
+            <div class="faq-header">
+                <h2 class="reveal">Preguntas frecuentes</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Cómo sé si necesito terapia?
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Si sentís malestar emocional, dificultades en tus relaciones, ansiedad, tristeza persistente
+                            o simplemente querés conocerte mejor, la terapia puede ayudarte. No es necesario estar en
+                            crisis para consultar.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-1">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Cuánto dura cada sesión?
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Cada sesión tiene una duración aproximada de 45 a 50 minutos. La frecuencia se acuerda en
+                            conjunto, generalmente siendo semanal.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-2">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Las sesiones online son igual de efectivas?
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí. Las sesiones online mantienen la misma calidad terapéutica que las presenciales. Lo
+                            importante es contar con un espacio tranquilo y privado desde donde conectarte.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-3">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Trabajás con obra social o prepaga?
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Para consultar sobre modalidades de pago, coberturas y valores actualizados, escribime por
+                            WhatsApp y con gusto te informo.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-4">
+                    <button class="faq-question" aria-expanded="false">
+                        ¿Qué es el psicoanálisis?
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>El psicoanálisis es un enfoque terapéutico que busca comprender los conflictos inconscientes
+                            que influyen en tu vida cotidiana. A través de la palabra, trabajamos juntos para descubrir
+                            nuevas formas de entenderte y relacionarte.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ CTA FINAL ═══════════ -->
+    <section class="cta-final section" id="contacto">
+        <div class="cta-psi-bg" aria-hidden="true">ψ</div>
+        <div class="container cta-final-content">
+            <h2 class="reveal">¿Querés dar el primer paso?</h2>
+            <p class="cta-subtitle reveal reveal-delay-1">El primer contacto es el más difícil. Yo te espero.</p>
+            <div class="reveal reveal-delay-2">
+                <a href="https://wa.me/5493416881600" class="btn-whatsapp btn-whatsapp-lg" id="cta-whatsapp-btn"
+                    target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    Contactame por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <h4>Lic. Cintia Martínez</h4>
+                    <p>Mat. 6830</p>
+                    <p>Psicóloga Psicoanalítica</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg></span>
+                            <a href="mailto:Psi.martinezcintia@gmail.com">Psi.martinezcintia@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg></span>
+                            <a href="tel:+5493416881600">(341) 156-881600</a>
+                        </li>
+                        <li>
+                            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg></span>
+                            9 de Julio 519, Carcarañá
+                        </li>
+                        <li>
+                            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg></span>
+                            San Luis 2287, Rosario
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Lic. Cintia Martínez. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════ FLOATING WHATSAPP ═══════════ -->
+    <a href="https://wa.me/5493416881600" class="whatsapp-float" id="whatsapp-float-btn" target="_blank"
+        rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- ═══════════ JAVASCRIPT ═══════════ -->
+    <script>
+        /* ─── Scroll Reveal ─── */
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        /* ─── Navbar scroll ─── */
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 80);
+        }, { passive: true });
+
+        /* ─── Mobile nav ─── */
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        const navOverlay = document.getElementById('navOverlay');
+
+        function toggleMobileNav() {
+            const isOpen = navLinks.classList.toggle('open');
+            navToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', isOpen);
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+        function closeMobileNav() {
+            navLinks.classList.remove('open');
+            navToggle.classList.remove('active');
+            navOverlay.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+        navToggle.addEventListener('click', toggleMobileNav);
+        navOverlay.addEventListener('click', closeMobileNav);
+        navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileNav));
+
+        /* ─── Smooth scroll ─── */
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navHeight = navbar.offsetHeight;
+                    window.scrollTo({
+                        top: target.getBoundingClientRect().top + window.scrollY - navHeight - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        /* ─── FAQ Accordion ─── */
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isActive = item.classList.contains('active');
+                // Close all
+                document.querySelectorAll('.faq-item.active').forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+                // Toggle clicked
+                if (!isActive) {
+                    item.classList.add('active');
+                    btn.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        /* ─── Floating WhatsApp visibility ─── */
+        const waFloat = document.getElementById('whatsapp-float-btn');
+        const heroSection = document.getElementById('hero');
+        waFloat.style.opacity = '0';
+        waFloat.style.pointerEvents = 'none';
+        waFloat.style.transition = 'opacity 0.4s ease, transform 0.3s ease, box-shadow 0.3s ease';
+
+        window.addEventListener('scroll', () => {
+            const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+            const past = window.scrollY > heroBottom - window.innerHeight * 0.5;
+            waFloat.style.opacity = past ? '1' : '0';
+            waFloat.style.pointerEvents = past ? 'auto' : 'none';
+        }, { passive: true });
+    </script>
+
+</body>
+
+</html>
